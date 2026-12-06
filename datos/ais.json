@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-05T21:51:26Z",
- "mensajes_ultima_corrida": 0,
+ "generado_utc": "2026-12-06T03:03:28Z",
+ "mensajes_ultima_corrida": 24,
  "buques": [
   {
    "mmsi": "701006286",
@@ -47,12 +47,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -33.12363,
-   "lon": -60.49842,
-   "velocidad": 0.1,
+   "lat": -33.12364,
+   "lon": -60.49811,
+   "velocidad": 0,
    "estado": "Fondeado",
    "zona": "Otra",
-   "visto_utc": "2026-12-05T13:59:28Z"
+   "visto_utc": "2026-12-06T03:02:26Z"
   },
   {
    "mmsi": "755004073",
@@ -380,19 +380,6 @@
    "visto_utc": "2026-12-05T14:01:29Z"
   },
   {
-   "mmsi": "636018663",
-   "nombre": "TIVOLI PARK",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -34.07796,
-   "lon": -59.02075,
-   "velocidad": 4.7,
-   "estado": "Navegando",
-   "zona": "Paraná inferior",
-   "visto_utc": "2026-12-04T07:36:45Z"
-  },
-  {
    "mmsi": "701006378",
    "nombre": "VICTOR ADOLFO",
    "imo": "",
@@ -679,17 +666,43 @@
    "visto_utc": "2026-12-05T04:37:49Z"
   },
   {
+   "mmsi": "219505000",
+   "nombre": "MAERSK LA PAZ",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -34.58072,
+   "lon": -58.36864,
+   "velocidad": 0,
+   "estado": "Amarrado",
+   "zona": "Río de la Plata",
+   "visto_utc": "2026-12-06T03:00:59Z"
+  },
+  {
+   "mmsi": "636018663",
+   "nombre": "TIVOLI PARK",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -34.72469,
+   "lon": -57.87881,
+   "velocidad": 0,
+   "estado": "Fondeado",
+   "zona": "Río de la Plata",
+   "visto_utc": "2026-12-06T03:01:22Z"
+  },
+  {
    "mmsi": "701006612",
    "nombre": "320 RIO PILCOMAYO",
    "imo": "648217602",
    "destino": "LA PAZ",
    "eta_ais": "16/10 19:00 UTC",
-   "lat": -32.71346,
-   "lon": -60.70387,
+   "lat": -32.7388,
+   "lon": -60.72622,
    "velocidad": 0,
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:06:17Z"
+   "visto_utc": "2026-12-06T02:58:57Z"
   },
   {
    "mmsi": "701006283",
@@ -718,6 +731,19 @@
    "visto_utc": "2026-12-05T14:04:48Z"
   },
   {
+   "mmsi": "353732000",
+   "nombre": "ATLAS S",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.75665,
+   "lon": -60.72064,
+   "velocidad": 0.1,
+   "estado": "Fondeado",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-06T03:02:34Z"
+  },
+  {
    "mmsi": "755164000",
    "nombre": "BELEN B",
    "imo": "",
@@ -729,6 +755,19 @@
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
    "visto_utc": "2026-12-04T23:31:02Z"
+  },
+  {
+   "mmsi": "205817000",
+   "nombre": "BOCHEM MUMBAI",
+   "imo": "9565637",
+   "destino": "SAN LORENZO",
+   "eta_ais": "05/12 22:00 UTC",
+   "lat": -32.68057,
+   "lon": -60.71022,
+   "velocidad": null,
+   "estado": "",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-06T02:57:07Z"
   },
   {
    "mmsi": "701006675",
@@ -762,12 +801,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.6043,
-   "lon": -60.7621,
+   "lat": -32.60434,
+   "lon": -60.76204,
    "velocidad": 0,
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:05:44Z"
+   "visto_utc": "2026-12-06T02:56:29Z"
   },
   {
    "mmsi": "645270000",
@@ -814,12 +853,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.63945,
-   "lon": -60.74195,
-   "velocidad": 2.6,
-   "estado": "Navegando",
+   "lat": -32.63751,
+   "lon": -60.74251,
+   "velocidad": 0.1,
+   "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-04T23:33:04Z"
+   "visto_utc": "2026-12-06T02:56:28Z"
   },
   {
    "mmsi": "701006473",
@@ -853,12 +892,12 @@
    "imo": "9965526",
    "destino": "AR SLO",
    "eta_ais": "29/11 04:39 UTC",
-   "lat": -32.62353,
-   "lon": -60.74918,
-   "velocidad": 0.1,
-   "estado": "Fondeado",
+   "lat": -32.59734,
+   "lon": -60.769,
+   "velocidad": 0,
+   "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-04T07:31:27Z"
+   "visto_utc": "2026-12-06T02:58:52Z"
   },
   {
    "mmsi": "701006740",
@@ -944,12 +983,12 @@
    "imo": "9791951",
    "destino": "BR POA>AR SLO",
    "eta_ais": "04/12 22:00 UTC",
-   "lat": -32.62998,
-   "lon": -60.74533,
-   "velocidad": 0,
+   "lat": -32.62996,
+   "lon": -60.74528,
+   "velocidad": 0.1,
    "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:00:56Z"
+   "visto_utc": "2026-12-06T03:01:54Z"
   },
   {
    "mmsi": "755075000",
@@ -1009,12 +1048,12 @@
    "imo": "9459292",
    "destino": "ARSLO",
    "eta_ais": "03/12 16:00 UTC",
-   "lat": -32.77262,
-   "lon": -60.72043,
-   "velocidad": 0,
-   "estado": "Amarrado",
+   "lat": -32.66157,
+   "lon": -60.72369,
+   "velocidad": 0.3,
+   "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T04:43:09Z"
+   "visto_utc": "2026-12-06T02:57:23Z"
   },
   {
    "mmsi": "311055300",
@@ -1023,11 +1062,11 @@
    "destino": "AR SLO",
    "eta_ais": "05/12 04:00 UTC",
    "lat": -32.71303,
-   "lon": -60.72523,
+   "lon": -60.72525,
    "velocidad": 0,
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:04:18Z"
+   "visto_utc": "2026-12-06T02:58:17Z"
   },
   {
    "mmsi": "701006268",
@@ -1048,12 +1087,12 @@
    "imo": "9474242",
    "destino": "AR SLO",
    "eta_ais": "02/12 11:00 UTC",
-   "lat": -32.71773,
-   "lon": -60.72505,
-   "velocidad": 0,
-   "estado": "Amarrado",
+   "lat": -32.62206,
+   "lon": -60.74906,
+   "velocidad": 0.9,
+   "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T04:38:18Z"
+   "visto_utc": "2026-12-06T03:01:12Z"
   },
   {
    "mmsi": "701001307",
@@ -1074,12 +1113,12 @@
    "imo": "",
    "destino": "SAN LORENZ0",
    "eta_ais": "09/03 06:00 UTC",
-   "lat": -32.62767,
-   "lon": -60.72203,
-   "velocidad": 7.8,
+   "lat": -32.54149,
+   "lon": -60.79721,
+   "velocidad": 0,
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-04T23:32:53Z"
+   "visto_utc": "2026-12-06T03:01:56Z"
   },
   {
    "mmsi": "249686000",
@@ -1126,12 +1165,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.60036,
-   "lon": -60.72848,
-   "velocidad": 5,
+   "lat": -32.56415,
+   "lon": -60.74786,
+   "velocidad": 0,
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:03:17Z"
+   "visto_utc": "2026-12-06T03:00:36Z"
   },
   {
    "mmsi": "636022924",
@@ -1178,12 +1217,12 @@
    "imo": "9712498",
    "destino": "AR_SLO",
    "eta_ais": "03/12 19:00 UTC",
-   "lat": -32.5843,
-   "lon": -60.77911,
-   "velocidad": 0.1,
-   "estado": "Navegando",
+   "lat": -32.5847,
+   "lon": -60.77967,
+   "velocidad": 0,
+   "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:05:46Z"
+   "visto_utc": "2026-12-06T03:01:32Z"
   },
   {
    "mmsi": "414725000",
@@ -1191,12 +1230,12 @@
    "imo": "9505455",
    "destino": "AR SLO",
    "eta_ais": "30/11 16:00 UTC",
-   "lat": -32.66263,
-   "lon": -60.72343,
-   "velocidad": 0.5,
-   "estado": "Fondeado",
+   "lat": -32.65763,
+   "lon": -60.73448,
+   "velocidad": 0,
+   "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T04:39:09Z"
+   "visto_utc": "2026-12-06T02:59:58Z"
   },
   {
    "mmsi": "636025781",
@@ -1217,12 +1256,12 @@
    "imo": "9571430",
    "destino": "AR SLO",
    "eta_ais": "04/12 18:00 UTC",
-   "lat": -32.667,
-   "lon": -60.72818,
-   "velocidad": 0.1,
-   "estado": "Navegando",
+   "lat": -32.66696,
+   "lon": -60.72821,
+   "velocidad": 0,
+   "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:00:34Z"
+   "visto_utc": "2026-12-06T02:57:50Z"
   },
   {
    "mmsi": "755129000",
@@ -1290,6 +1329,19 @@
    "visto_utc": "2026-12-05T04:42:14Z"
   },
   {
+   "mmsi": "701006396",
+   "nombre": "VB RECOLETA",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.69737,
+   "lon": -60.72352,
+   "velocidad": 0,
+   "estado": "8",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-06T03:01:43Z"
+  },
+  {
    "mmsi": "755999997",
    "nombre": "VERONICA V",
    "imo": "1070064",
@@ -1300,7 +1352,7 @@
    "velocidad": 0,
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-05T14:04:13Z"
+   "visto_utc": "2026-12-06T02:57:43Z"
   },
   {
    "mmsi": "755120000",

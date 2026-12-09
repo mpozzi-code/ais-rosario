@@ -1,7 +1,20 @@
 {
- "generado_utc": "2026-12-09T06:10:36Z",
- "mensajes_ultima_corrida": 57,
+ "generado_utc": "2026-12-09T21:37:50Z",
+ "mensajes_ultima_corrida": 67,
  "buques": [
+  {
+   "mmsi": "229623000",
+   "nombre": "ANDREAS PETRAKIS",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -34.15738,
+   "lon": -58.26557,
+   "velocidad": 10.4,
+   "estado": "Navegando",
+   "zona": "Otra",
+   "visto_utc": "2026-12-09T21:32:58Z"
+  },
   {
    "mmsi": "701006679",
    "nombre": "COOPOR ESTIBADOR I",
@@ -55,19 +68,6 @@
    "visto_utc": "2026-12-09T06:10:03Z"
   },
   {
-   "mmsi": "219031666",
-   "nombre": "INDONESIAN BULKER",
-   "imo": "9806304",
-   "destino": "AR ROS",
-   "eta_ais": "30/11 11:30 UTC",
-   "lat": -33.12205,
-   "lon": -60.51087,
-   "velocidad": 0,
-   "estado": "Fondeado",
-   "zona": "Otra",
-   "visto_utc": "2026-12-06T11:19:36Z"
-  },
-  {
    "mmsi": "477195600",
    "nombre": "MOUNT HIKURANGI",
    "imo": "9580039",
@@ -107,19 +107,6 @@
    "visto_utc": "2026-12-07T01:30:02Z"
   },
   {
-   "mmsi": "701006760",
-   "nombre": "ALBERTO V",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -34.44654,
-   "lon": -58.41211,
-   "velocidad": 7.1,
-   "estado": "8",
-   "zona": "Paraná inferior",
-   "visto_utc": "2026-12-07T01:31:43Z"
-  },
-  {
    "mmsi": "720037000",
    "nombre": "BARRANQUILLA",
    "imo": "",
@@ -146,17 +133,17 @@
    "visto_utc": "2026-12-07T23:59:58Z"
   },
   {
-   "mmsi": "701006356",
-   "nombre": "CORRIENTES",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -34.38154,
-   "lon": -58.57458,
-   "velocidad": 1.2,
-   "estado": "Sin dato",
+   "mmsi": "538010829",
+   "nombre": "CETUS SPADE",
+   "imo": "9731406",
+   "destino": "ARSLO",
+   "eta_ais": "06/12 20:00 UTC",
+   "lat": -34.30163,
+   "lon": -58.52062,
+   "velocidad": 10,
+   "estado": "Navegando",
    "zona": "Paraná inferior",
-   "visto_utc": "2026-12-06T19:30:05Z"
+   "visto_utc": "2026-12-09T21:37:08Z"
   },
   {
    "mmsi": "701006462",
@@ -198,19 +185,6 @@
    "visto_utc": "2026-12-07T23:56:56Z"
   },
   {
-   "mmsi": "701006243",
-   "nombre": "EL UNO",
-   "imo": "",
-   "destino": "KM.270.RP.VTA.BS.AS.",
-   "eta_ais": "11/02 07:30 UTC",
-   "lat": -34.46228,
-   "lon": -58.40245,
-   "velocidad": null,
-   "estado": "",
-   "zona": "Paraná inferior",
-   "visto_utc": "2026-12-06T11:14:26Z"
-  },
-  {
    "mmsi": "538006287",
    "nombre": "FIORA TOPIC",
    "imo": "",
@@ -227,14 +201,14 @@
    "mmsi": "701501000",
    "nombre": "GC 78 MADRYN",
    "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -34.41623,
-   "lon": -58.57951,
+   "destino": "0",
+   "eta_ais": "11/12 02:00 UTC",
+   "lat": -34.41625,
+   "lon": -58.5795,
    "velocidad": 0,
    "estado": "Navegando",
    "zona": "Paraná inferior",
-   "visto_utc": "2026-12-09T06:07:36Z"
+   "visto_utc": "2026-12-09T21:35:26Z"
   },
   {
    "mmsi": "701516000",
@@ -242,12 +216,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -34.40129,
-   "lon": -58.52138,
-   "velocidad": 0.1,
+   "lat": -34.416,
+   "lon": -58.57943,
+   "velocidad": 0,
    "estado": "Navegando",
    "zona": "Paraná inferior",
-   "visto_utc": "2026-12-06T19:36:03Z"
+   "visto_utc": "2026-12-09T21:36:52Z"
   },
   {
    "mmsi": "247441300",
@@ -255,12 +229,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -34.06418,
-   "lon": -59.03509,
-   "velocidad": 0.1,
+   "lat": -34.43553,
+   "lon": -58.42001,
+   "velocidad": 12.8,
    "estado": "Navegando",
    "zona": "Paraná inferior",
-   "visto_utc": "2026-12-07T23:59:43Z"
+   "visto_utc": "2026-12-09T21:31:52Z"
   },
   {
    "mmsi": "636025521",
@@ -328,19 +302,6 @@
    "visto_utc": "2026-12-09T06:08:21Z"
   },
   {
-   "mmsi": "755002730",
-   "nombre": "PAPU SUR",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -34.48192,
-   "lon": -58.38629,
-   "velocidad": 7.1,
-   "estado": "Amarrado",
-   "zona": "Paraná inferior",
-   "visto_utc": "2026-12-06T19:29:55Z"
-  },
-  {
    "mmsi": "755106000",
    "nombre": "PIRAVERA",
    "imo": "",
@@ -367,30 +328,17 @@
    "visto_utc": "2026-12-08T00:03:27Z"
   },
   {
-   "mmsi": "312107000",
-   "nombre": "QUEEN LILA",
+   "mmsi": "755055000",
+   "nombre": "RAUL D",
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -33.50228,
-   "lon": -59.94042,
-   "velocidad": 10.4,
+   "lat": -34.32805,
+   "lon": -58.48792,
+   "velocidad": 6,
    "estado": "Navegando",
    "zona": "Paraná inferior",
-   "visto_utc": "2026-12-08T00:00:22Z"
-  },
-  {
-   "mmsi": "701006867",
-   "nombre": "SABATER R",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -34.41722,
-   "lon": -58.53539,
-   "velocidad": 7.1,
-   "estado": "Sin dato",
-   "zona": "Paraná inferior",
-   "visto_utc": "2026-12-06T19:34:37Z"
+   "visto_utc": "2026-12-09T21:36:07Z"
   },
   {
    "mmsi": "701006245",
@@ -458,6 +406,19 @@
    "visto_utc": "2026-12-07T23:58:44Z"
   },
   {
+   "mmsi": "701006355",
+   "nombre": "ZELANDIA",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -34.3294,
+   "lon": -58.48635,
+   "velocidad": 7.2,
+   "estado": "Amarrado",
+   "zona": "Paraná inferior",
+   "visto_utc": "2026-12-09T21:36:18Z"
+  },
+  {
    "mmsi": "538007660",
    "nombre": "ADVENTURER",
    "imo": "",
@@ -510,19 +471,6 @@
    "visto_utc": "2026-12-08T00:03:55Z"
   },
   {
-   "mmsi": "352005786",
-   "nombre": "EKATERINA",
-   "imo": "9641807",
-   "destino": "AR REC",
-   "eta_ais": "01/12 17:00 UTC",
-   "lat": -33.04777,
-   "lon": -60.57311,
-   "velocidad": 0,
-   "estado": "Amarrado",
-   "zona": "Rosario",
-   "visto_utc": "2026-12-06T11:15:00Z"
-  },
-  {
    "mmsi": "701503000",
    "nombre": "GC77 GFO SAN MATIAS",
    "imo": "",
@@ -549,6 +497,19 @@
    "visto_utc": "2026-12-08T00:01:09Z"
   },
   {
+   "mmsi": "538012314",
+   "nombre": "JAG PRANESH",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -33.05114,
+   "lon": -60.5637,
+   "velocidad": 10.5,
+   "estado": "Navegando",
+   "zona": "Rosario",
+   "visto_utc": "2026-12-09T21:36:26Z"
+  },
+  {
    "mmsi": "567618000",
    "nombre": "JERA",
    "imo": "9610884",
@@ -560,19 +521,6 @@
    "estado": "Navegando",
    "zona": "Rosario",
    "visto_utc": "2026-12-09T06:06:00Z"
-  },
-  {
-   "mmsi": "701124000",
-   "nombre": "JULIO A",
-   "imo": "9452816",
-   "destino": "ARROYO SECO",
-   "eta_ais": "05/12 07:00 UTC",
-   "lat": -33.01795,
-   "lon": -60.59205,
-   "velocidad": 8.9,
-   "estado": "Navegando",
-   "zona": "Rosario",
-   "visto_utc": "2026-12-06T11:18:36Z"
   },
   {
    "mmsi": "710001270",
@@ -627,19 +575,6 @@
    "visto_utc": "2026-12-07T23:56:44Z"
   },
   {
-   "mmsi": "636020417",
-   "nombre": "STAR VIRGINIA",
-   "imo": "9698874",
-   "destino": "ARROS",
-   "eta_ais": "01/12 15:00 UTC",
-   "lat": -32.9854,
-   "lon": -60.61621,
-   "velocidad": 0,
-   "estado": "Amarrado",
-   "zona": "Rosario",
-   "visto_utc": "2026-12-06T11:13:54Z"
-  },
-  {
    "mmsi": "253454000",
    "nombre": "TACCOLA",
    "imo": "",
@@ -671,25 +606,38 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.87511,
-   "lon": -60.66407,
-   "velocidad": 0,
+   "lat": -32.87777,
+   "lon": -60.67786,
+   "velocidad": 6.2,
    "estado": "Sin dato",
    "zona": "Rosario",
-   "visto_utc": "2026-12-08T00:00:20Z"
+   "visto_utc": "2026-12-09T21:37:15Z"
   },
   {
-   "mmsi": "701006633",
-   "nombre": "DN55",
+   "mmsi": "701006706",
+   "nombre": "",
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -34.57062,
-   "lon": -58.35598,
-   "velocidad": 0.4,
-   "estado": "Sin dato",
+   "lat": -34.57669,
+   "lon": -58.36759,
+   "velocidad": 9.6,
+   "estado": "Navegando",
    "zona": "Río de la Plata",
-   "visto_utc": "2026-12-06T19:35:42Z"
+   "visto_utc": "2026-12-09T21:34:34Z"
+  },
+  {
+   "mmsi": "701006157",
+   "nombre": "BG TIGER",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -34.57348,
+   "lon": -58.38334,
+   "velocidad": 0,
+   "estado": "Navegando",
+   "zona": "Río de la Plata",
+   "visto_utc": "2026-12-09T21:30:36Z"
   },
   {
    "mmsi": "232043527",
@@ -718,6 +666,19 @@
    "visto_utc": "2026-12-08T00:04:06Z"
   },
   {
+   "mmsi": "538005735",
+   "nombre": "SAN FRANCISCA",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -34.61499,
+   "lon": -58.21882,
+   "velocidad": 12.6,
+   "estado": "Navegando",
+   "zona": "Río de la Plata",
+   "visto_utc": "2026-12-09T21:35:05Z"
+  },
+  {
    "mmsi": "354273000",
    "nombre": "SIROCO",
    "imo": "",
@@ -736,12 +697,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.53811,
-   "lon": -60.76428,
+   "lat": -32.53813,
+   "lon": -60.76425,
    "velocidad": 0,
    "estado": "8",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:08:17Z"
+   "visto_utc": "2026-12-09T21:31:30Z"
   },
   {
    "mmsi": "701006612",
@@ -749,12 +710,12 @@
    "imo": "648217602",
    "destino": "LA PAZ",
    "eta_ais": "16/10 19:00 UTC",
-   "lat": -32.7388,
-   "lon": -60.72621,
-   "velocidad": 0,
+   "lat": -32.73843,
+   "lon": -60.72644,
+   "velocidad": 0.6,
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:08:58Z"
+   "visto_utc": "2026-12-09T21:37:46Z"
   },
   {
    "mmsi": "215521000",
@@ -768,6 +729,19 @@
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
    "visto_utc": "2026-12-08T00:00:04Z"
+  },
+  {
+   "mmsi": "701006760",
+   "nombre": "ALBERTO V",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.52736,
+   "lon": -60.80201,
+   "velocidad": 12.8,
+   "estado": "Navegando",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-09T21:30:29Z"
   },
   {
    "mmsi": "701006283",
@@ -794,6 +768,19 @@
    "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
    "visto_utc": "2026-12-07T01:30:19Z"
+  },
+  {
+   "mmsi": "701000018",
+   "nombre": "ARA CDAD ZARATE",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.4973,
+   "lon": -60.77956,
+   "velocidad": 10,
+   "estado": "Navegando",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-09T21:33:21Z"
   },
   {
    "mmsi": "755003917",
@@ -866,51 +853,38 @@
    "imo": "9658800",
    "destino": "ARSLO",
    "eta_ais": "07/12 14:00 UTC",
-   "lat": -32.71767,
+   "lat": -32.71765,
    "lon": -60.72523,
    "velocidad": 0,
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-08T21:37:29Z"
+   "visto_utc": "2026-12-09T21:34:28Z"
   },
   {
    "mmsi": "636021579",
    "nombre": "BUNUN TREASURE",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -32.76257,
-   "lon": -60.71929,
+   "imo": "9894715",
+   "destino": "ARSLO",
+   "eta_ais": "07/12 08:00 UTC",
+   "lat": -32.76258,
+   "lon": -60.71899,
    "velocidad": 0.1,
    "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:04:07Z"
+   "visto_utc": "2026-12-09T21:36:19Z"
   },
   {
-   "mmsi": "538010829",
-   "nombre": "CETUS SPADE",
-   "imo": "9731406",
-   "destino": "ARSLO",
-   "eta_ais": "06/12 20:00 UTC",
-   "lat": -32.83516,
-   "lon": -60.69439,
-   "velocidad": 11.7,
-   "estado": "Navegando",
-   "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:06:50Z"
-  },
-  {
-   "mmsi": "636017415",
-   "nombre": "CHRYSSA K",
-   "imo": "9595852",
-   "destino": "AR SLO",
-   "eta_ais": "03/12 12:00 UTC",
-   "lat": -32.60436,
-   "lon": -60.76207,
+   "mmsi": "701006675",
+   "nombre": "CAMPEADOR",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.69903,
+   "lon": -60.72371,
    "velocidad": 0,
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-06T19:29:29Z"
+   "visto_utc": "2026-12-09T21:33:48Z"
   },
   {
    "mmsi": "232027637",
@@ -924,6 +898,19 @@
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
    "visto_utc": "2026-12-08T00:00:44Z"
+  },
+  {
+   "mmsi": "755125000",
+   "nombre": "DON ARMANDO H",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.54942,
+   "lon": -60.79355,
+   "velocidad": 0.2,
+   "estado": "Navegando",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-09T21:34:09Z"
   },
   {
    "mmsi": "755194200",
@@ -1009,12 +996,12 @@
    "imo": "",
    "destino": "SAN_NICO",
    "eta_ais": "05/02 08:00 UTC",
-   "lat": -32.63442,
-   "lon": -60.72564,
+   "lat": -32.69758,
+   "lon": -60.72341,
    "velocidad": 0,
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:09:21Z"
+   "visto_utc": "2026-12-09T21:30:50Z"
   },
   {
    "mmsi": "255806204",
@@ -1074,38 +1061,25 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.71983,
-   "lon": -60.72738,
+   "lat": -32.71981,
+   "lon": -60.72735,
    "velocidad": 0,
    "estado": "Fondeado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:07:06Z"
+   "visto_utc": "2026-12-09T21:36:51Z"
   },
   {
-   "mmsi": "370328000",
-   "nombre": "JIPRO NEFTIS",
-   "imo": "9459292",
-   "destino": "ARSLO",
-   "eta_ais": "03/12 16:00 UTC",
-   "lat": -32.66159,
-   "lon": -60.72384,
-   "velocidad": 0.3,
-   "estado": "Fondeado",
+   "mmsi": "755113000",
+   "nombre": "IMPALA PANTANAL",
+   "imo": "",
+   "destino": "ASUNCION",
+   "eta_ais": "18/12 12:00 UTC",
+   "lat": -32.53997,
+   "lon": -60.76128,
+   "velocidad": 0.2,
+   "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-06T11:15:51Z"
-  },
-  {
-   "mmsi": "311055300",
-   "nombre": "KOSZALIN",
-   "imo": "9594236",
-   "destino": "AR SLO",
-   "eta_ais": "05/12 04:00 UTC",
-   "lat": -32.71305,
-   "lon": -60.72523,
-   "velocidad": 0,
-   "estado": "Amarrado",
-   "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-06T11:13:19Z"
+   "visto_utc": "2026-12-09T21:36:06Z"
   },
   {
    "mmsi": "701001307",
@@ -1113,12 +1087,12 @@
    "imo": "",
    "destino": "SAN LORENZO",
    "eta_ais": "28/07 06:00 UTC",
-   "lat": -32.75739,
-   "lon": -60.71753,
-   "velocidad": 0.7,
+   "lat": -32.71976,
+   "lon": -60.72708,
+   "velocidad": 0,
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-08T21:31:48Z"
+   "visto_utc": "2026-12-09T21:33:08Z"
   },
   {
    "mmsi": "701006443",
@@ -1152,12 +1126,12 @@
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -32.72095,
-   "lon": -60.72572,
+   "lat": -32.72108,
+   "lon": -60.72575,
    "velocidad": 0,
    "estado": "Amarrado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:05:11Z"
+   "visto_utc": "2026-12-09T21:32:15Z"
   },
   {
    "mmsi": "701138000",
@@ -1186,17 +1160,43 @@
    "visto_utc": "2026-12-08T00:04:26Z"
   },
   {
+   "mmsi": "755991013",
+   "nombre": "PUMA",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.64678,
+   "lon": -60.72997,
+   "velocidad": 0,
+   "estado": "Navegando",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-09T21:37:27Z"
+  },
+  {
+   "mmsi": "312107000",
+   "nombre": "QUEEN LILA",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.77241,
+   "lon": -60.72043,
+   "velocidad": 0.3,
+   "estado": "Navegando",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-09T21:36:25Z"
+  },
+  {
    "mmsi": "755044000",
    "nombre": "R/E CHACO X",
    "imo": "",
    "destino": "ASUNCION PY",
    "eta_ais": "01/09 07:00 UTC",
-   "lat": -32.63504,
-   "lon": -60.7209,
+   "lat": -32.63165,
+   "lon": -60.72034,
    "velocidad": 0,
    "estado": "Varado",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:07:30Z"
+   "visto_utc": "2026-12-09T21:36:37Z"
   },
   {
    "mmsi": "755003957",
@@ -1223,19 +1223,6 @@
    "estado": "Navegando",
    "zona": "San Lorenzo / Timbúes",
    "visto_utc": "2026-12-08T21:31:22Z"
-  },
-  {
-   "mmsi": "755055000",
-   "nombre": "RAUL D",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -32.52204,
-   "lon": -60.75566,
-   "velocidad": 9.8,
-   "estado": "Navegando",
-   "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-06T11:20:14Z"
   },
   {
    "mmsi": "755039000",
@@ -1303,19 +1290,6 @@
    "visto_utc": "2026-12-08T21:33:41Z"
   },
   {
-   "mmsi": "538008707",
-   "nombre": "SOLAR SHERIDAN",
-   "imo": "9877652",
-   "destino": "AR SLO",
-   "eta_ais": "04/12 19:00 UTC",
-   "lat": -32.81224,
-   "lon": -60.69654,
-   "velocidad": 0,
-   "estado": "Fondeado",
-   "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-06T19:34:58Z"
-  },
-  {
    "mmsi": "636025781",
    "nombre": "STAR EVELINA",
    "imo": "1042732",
@@ -1342,6 +1316,19 @@
    "visto_utc": "2026-12-09T06:06:45Z"
   },
   {
+   "mmsi": "701006569",
+   "nombre": "TUMBADOR I",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.6362,
+   "lon": -60.74146,
+   "velocidad": 0.1,
+   "estado": "10",
+   "zona": "San Lorenzo / Timbúes",
+   "visto_utc": "2026-12-09T21:37:14Z"
+  },
+  {
    "mmsi": "311001554",
    "nombre": "UNITY HARMONY",
    "imo": "9791054",
@@ -1360,12 +1347,12 @@
    "imo": "",
    "destino": "ASUNCION",
    "eta_ais": "18/09 06:00 UTC",
-   "lat": -32.55873,
-   "lon": -60.78998,
-   "velocidad": 2.4,
+   "lat": -32.59329,
+   "lon": -60.76597,
+   "velocidad": 11,
    "estado": "Maniobra restringida",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:04:39Z"
+   "visto_utc": "2026-12-09T21:35:07Z"
   },
   {
    "mmsi": "636021975",
@@ -1387,11 +1374,11 @@
    "destino": "",
    "eta_ais": "",
    "lat": -32.6974,
-   "lon": -60.72349,
+   "lon": -60.72348,
    "velocidad": 0,
    "estado": "8",
    "zona": "San Lorenzo / Timbúes",
-   "visto_utc": "2026-12-09T06:10:06Z"
+   "visto_utc": "2026-12-09T21:37:15Z"
   },
   {
    "mmsi": "755999997",
@@ -1446,6 +1433,19 @@
    "visto_utc": "2026-12-07T01:29:09Z"
   },
   {
+   "mmsi": "720951000",
+   "nombre": "HB CENTAURUS",
+   "imo": "",
+   "destino": "",
+   "eta_ais": "",
+   "lat": -32.95411,
+   "lon": -60.61596,
+   "velocidad": 8.6,
+   "estado": "Navegando",
+   "zona": "TPR",
+   "visto_utc": "2026-12-09T21:36:08Z"
+  },
+  {
    "mmsi": "538009801",
    "nombre": "HELIOS",
    "imo": "",
@@ -1459,17 +1459,17 @@
    "visto_utc": "2026-12-08T21:32:12Z"
   },
   {
-   "mmsi": "755113000",
-   "nombre": "IMPALA PANTANAL",
+   "mmsi": "538010081",
+   "nombre": "PORT FUKUOKA",
    "imo": "",
    "destino": "",
    "eta_ais": "",
-   "lat": -33.28048,
-   "lon": -60.22689,
-   "velocidad": 4.5,
+   "lat": -32.94535,
+   "lon": -60.62499,
+   "velocidad": 10.2,
    "estado": "Navegando",
-   "zona": "Villa Const. / San Nicolás",
-   "visto_utc": "2026-12-09T06:05:16Z"
+   "zona": "TPR",
+   "visto_utc": "2026-12-09T21:36:21Z"
   },
   {
    "mmsi": "314001175",
@@ -1483,19 +1483,6 @@
    "estado": "Navegando",
    "zona": "Villa Const. / San Nicolás",
    "visto_utc": "2026-12-07T01:31:17Z"
-  },
-  {
-   "mmsi": "645806000",
-   "nombre": "PINTA",
-   "imo": "",
-   "destino": "",
-   "eta_ais": "",
-   "lat": -33.22693,
-   "lon": -60.31993,
-   "velocidad": 0,
-   "estado": "Amarrado",
-   "zona": "Villa Const. / San Nicolás",
-   "visto_utc": "2026-12-06T11:16:33Z"
   }
  ]
 }
